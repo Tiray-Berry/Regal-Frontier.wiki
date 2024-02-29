@@ -11,4 +11,6 @@ WADS
 Top Down Map Diagram (First Iteration)
 ![Iron Frontier Map Diagram](https://github.com/Tiray-Berry/Codename-Deathmatch/assets/150881613/1b4e35f4-2b93-4476-b247-3700e6b8e746)
 
-
+**UPDATE 1.00**
+This is my first level diagram captured inside of Trenchbroom. Design is developing at a steady pace.
+![image_2024-02-29_075935487](https://github.com/Tiray-Berry/Codename-Deathmatch/assets/150881613/ffcbaeb4-b8b1-4e39-8a7f-f7783a928ce1)
